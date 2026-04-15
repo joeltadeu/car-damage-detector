@@ -1,0 +1,15 @@
+# Car Damage Detector — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# Note: PyTorch must be installed separately with the correct CUDA version.
+# See README.md Step 2 for the exact pip install command.
+
+tensorflow==2.13.0
+numpy==1.21.0
+Pillow
+scipy
+matplotlib
+pycocotools
+onnx
+onnxruntime
+yapf==0.40.1

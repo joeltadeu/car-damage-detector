@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts — do not commit large binary files to git
+# Upload cardd_model.tflite separately (e.g. GitHub Releases or Google Drive)
+model/*.h5
+model/*.tflite
+model/*.onnx
+model/*.pth
+model/cardd_saved_model/
+
+# Dataset — never commit the dataset to git
+cardd_data/
+data/
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/app/build/
+android/build/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
